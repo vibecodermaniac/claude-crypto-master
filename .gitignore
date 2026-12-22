@@ -1,0 +1,18 @@
+# Bot runtime data (personal - never commit)
+state.json
+state.tmp
+bot.log
+server.log
+results.json
+data/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Backups / editor
+*.bak*
+.DS_Store
+Thumbs.db
