@@ -119,8 +119,8 @@ You do **not** need to know how to code. Follow these steps once.
 ### Step 2 — Download the bot
 
 - **Easy way:** on this GitHub page click the green **Code** button → **Download ZIP**. Unzip it somewhere simple,
-  for example `D:\Trading AI\crypto-bot`.
-- **With Git:** `git clone https://github.com/<your-username>/<this-repo>.git`
+  for example `D:\Trading AI\claude-crypto-master`.
+- **With Git:** `git clone https://github.com/vibecodermaniac/claude-crypto-master.git`
 
 ### Step 3 — Start it
 
@@ -150,7 +150,7 @@ There is **no black console window**. The bot runs silently in the background; t
 ## Install on macOS / Linux
 
 ```bash
-cd crypto-bot                      # the folder you downloaded
+cd claude-crypto-master            # the folder you downloaded
 python3 -m pip install -r requirements.txt
 python3 app.py
 ```
@@ -227,16 +227,16 @@ Vultr, DigitalOcean or Hetzner) is enough.
 1. **Create the server**: Ubuntu 22.04 or 24.04 LTS. Note its IP address and root password.
 2. **Copy the bot to the server** (run on your own computer, in PowerShell or a terminal):
    ```
-   scp -r "D:\Trading AI\crypto-bot" root@YOUR_SERVER_IP:/root/crypto-bot
+   scp -r "D:\Trading AI\claude-crypto-master" root@YOUR_SERVER_IP:/root/claude-crypto-master
    ```
-   Or on the server: `git clone https://github.com/<your-username>/<this-repo>.git /root/crypto-bot`
+   Or on the server: `git clone https://github.com/vibecodermaniac/claude-crypto-master.git /root/claude-crypto-master`
 3. **Log in to the server**:
    ```
    ssh root@YOUR_SERVER_IP
    ```
 4. **Install and start** (pick your own strong dashboard password):
    ```
-   cd /root/crypto-bot
+   cd /root/claude-crypto-master
    sudo bash setup_server.sh YOUR_STRONG_PASSWORD
    ```
    The script installs Python, creates a virtual environment, downloads data, runs the backtest, creates a
